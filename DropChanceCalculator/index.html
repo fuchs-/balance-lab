@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>BalanceLab - Drop Chance Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>BalanceLab</h1>
+    <h2>Drop Chance Calculator</h2>
+  </header>
+
+  <main>
+    <div class="box">
+
+      <label>Drop chance per attempt (%)</label>
+      <input id="dropChance" type="number" value="5" onClick="this.select()">
+
+      <label>Number of attempts</label>
+      <input id="attempts" type="number" value="50" onClick="this.select()">
+
+      <button onclick="calculate()">Calculate</button>
+
+      <p id="result"></p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

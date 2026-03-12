@@ -1,0 +1,37 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #1e1e1e;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+}
+
+.box {
+    background: #2b2b2b;
+    padding: 30px;
+    border-radius: 10px;
+    width: 350px;
+}
+
+input {
+    width: 96%;
+    margin-bottom: 15px;
+    padding: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
