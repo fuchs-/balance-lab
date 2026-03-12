@@ -1,4 +1,5 @@
-# BalanceLab – Drop Chance Calculator
+# BalanceLab
+## Drop Chance Calculator
 
 A tiny prototype tool for game developers to reason about RNG drop rates.
 

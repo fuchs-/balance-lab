@@ -14,6 +14,6 @@ function calculate() {
 
     //displaying result
     document.getElementById("result").innerHTML =
-        "Chance of dropping at least once: <strong>" + chanceOfDropping + "%</strong><br>" +
-        "Expected attempts to see the item: <strong>" + expectedAttempts + "</strong>";
+        "Chance of dropping at least once: <b>" + chanceOfDropping + "%</b><br>" +
+        "Expected attempts to see the item: <b>" + expectedAttempts + "</b>";
 }
